@@ -22,7 +22,7 @@ PCの買い替えや環境移行時に、既存の作業環境を再現できる
 JavaScriptを使用して、Webサイトの動作や機能を
 カスタマイズするためのブラウザ拡張機能。
 
-- [Tampermonkey公式サイト](https://www.tampermonkey.net/)
+- [Tampermonkey公式サイト](https://chromewebstore.google.com/detail/tampermonkey/dhdgffkkebhmkfjojejmpbldmpobfkfo?hl=ja)
 
 #### 動画のダブルクリックによる全画面表示の無効化
 
